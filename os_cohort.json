@@ -1,0 +1,18 @@
+{
+  "model_path": "checkpoints/stage2_os_predict.pth",
+  "output_dir": "results/os/archetypes",
+  "cohorts": [
+    {
+      "name": "os",
+      "processed_root": "work/os",
+      "cell_root": "data/cells",
+      "gene_root": "work/genes",
+      "svs_root": "data/slides",
+      "geojson_root": "data/cells",
+      "pos_level": 512,
+      "label": {
+        "file": "data/survival.csv"
+      }
+    }
+  ]
+}

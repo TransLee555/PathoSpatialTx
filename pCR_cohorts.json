@@ -1,0 +1,20 @@
+{
+  "model_path": "checkpoints/stage2_pCR_predict.pt",
+  "output_dir": "results/pcr/archetypes",
+  "cohorts": [
+    {
+      "name": "pCR",
+      "processed_root": "work/pcr",
+      "cell_root": "data/cells",
+      "gene_root": "work/genes",
+      "svs_root": "data/slides",
+      "geojson_root": "data/cells",
+      "pos_level": 512,
+      "label": {
+        "file": "data/pcr.csv",
+        "patient_column": "Patient",
+        "value_column": "Responder"
+      }
+    }
+  ]
+}
